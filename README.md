@@ -1,4 +1,3 @@
-## Hi there 👋
 # Hi there, I'm Dr. Swetha 👋
 
 I am a pharmaceutical scientist and computational researcher working at the intersection of deep learning, cheminformatics, and software engineering. My work focuses on leveraging generative AI architectures to accelerate targeted drug discovery and building scalable, high-performance tools for healthcare data.
