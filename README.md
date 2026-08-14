@@ -1,23 +1,41 @@
 # Hi there, I'm Dr. Swetha 👋
 
-I am a pharmaceutical scientist and computational researcher working at the intersection of deep learning, cheminformatics, and software engineering. My work focuses on leveraging generative AI architectures to accelerate targeted drug discovery and building scalable, high-performance tools for healthcare data.
+I am a pharmaceutical scientist and computational researcher with a background in medicinal chemistry and drug discovery.
 
+My research experience spans molecular modelling, virtual screening, computational drug design, and experimental evaluation of small molecules. I am currently expanding this work toward machine learning and data-driven approaches for molecular property prediction and drug discovery.
+
+Research interests
+1.	Computational drug discovery
+2.	Molecular modelling and cheminformatics
+3.	Machine learning for molecular property prediction
+4.	AI-assisted molecular design
+5.	Data-driven approaches to drug discovery
+6.	Probabilistic and data-efficient modelling
 ---
 
 ### 🛠️ Core Tech Stack
 
 *   **Languages:** `Python` | `Go (Golang)` | `R` | `SQL`
-*   **AI & Deep Learning:** `PyTorch` | `Scikit-Learn` | Variational Autoencoders (VAEs) | GFlowNets
-*   **Cheminformatics & Structural Biology:** `RDKit` | `PyMOL` | `ChimeraX` | Virtual Screening Pipelines
-*   **Data & DevOps:** `Git` | `Docker` | `FAERS` Database Management
+*   **Machin Learning:** `PyTorch` | `Scikit-Learn` | 'NumPy' | 'Pandas'
+*   **Cheminformatics & molecular modelling:** `RDKit` | `PyMOL` | `ChimeraX` | Virtual Screening | Pharmacophore mmodelling
+*   **Others:** `Git` | `Docker` | `FAERS` Database Management
 
 ---
 
-### 🚀 Current Focus & Research
+Selected computational projects
 
-*   **Generative Molecular Design:** Implementing VAEs and GFlowNets for multi-target virtual screening, specifically targeting neurodegenerative disease pathways (BACE1, AChE, MAOB).
-*   **Healthcare Software Engineering:** Developing high-performance, concurrent backend tools in **Go** to parse and analyze large-scale clinical safety data (like the FDA FAERS database).
-*   **Upskilling:** Scaling deep learning models for high-throughput cloud workflows and exploring advanced deep generative modeling architectures.
+Molecular Property Predictor
+Machine-learning workflows for predicting molecular properties from chemical structures using RDKit and PyTorch.
+
+Go Health Analytics
+A Go-based tool for parsing and processing large-scale adverse-event data, with an emphasis on streaming and concurrent data processing.
+
+Background
+
+My doctoral research focused on the identification and evaluation of small molecules for Alzheimer's disease, combining computational design, synthesis, and biological evaluation.
+
+I am particularly interested in developing computational methods that can connect molecular structure, chemical space, and biological properties in practical drug-discovery workflows.
+
 
 ---
 
