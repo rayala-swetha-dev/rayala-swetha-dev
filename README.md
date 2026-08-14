@@ -4,7 +4,7 @@ I am a pharmaceutical scientist and computational researcher with a background i
 
 My research experience spans molecular modelling, virtual screening, computational drug design, and experimental evaluation of small molecules. I am currently expanding this work toward machine learning and data-driven approaches for molecular property prediction and drug discovery.
 
-Research interests
+## Research interests
 1.	Computational drug discovery
 2.	Molecular modelling and cheminformatics
 3.	Machine learning for molecular property prediction
@@ -22,15 +22,15 @@ Research interests
 
 ---
 
-Selected computational projects
+## Selected computational projects
 
-Molecular Property Predictor
+**Molecular Property Predictor**
 Machine-learning workflows for predicting molecular properties from chemical structures using RDKit and PyTorch.
 
-Go Health Analytics
+**Go Health Analytics**
 A Go-based tool for parsing and processing large-scale adverse-event data, with an emphasis on streaming and concurrent data processing.
 
-Background
+## Background
 
 My doctoral research focused on the identification and evaluation of small molecules for Alzheimer's disease, combining computational design, synthesis, and biological evaluation.
 
